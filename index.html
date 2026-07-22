@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>方位のいえ｜新居からはじめる、やさしい風水</title>
+<meta name="description" content="新居に引っ越した方へ。風水を「暮らしを整える知恵」として、方位・部屋・運気の順にやさしく案内する情報メディアです。">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap nav">
+    <a href="index.html" class="brand"><span class="mark" aria-hidden="true"></span>方位のいえ</a>
+    <ul>
+      <li><a class="link" href="#steps">はじめに</a></li>
+      <li><a class="link" href="#rooms">部屋別</a></li>
+      <li><a class="link" href="#dirs">八方位</a></li>
+      <li><a class="link" href="#goals">運気別</a></li>
+    </ul>
+    <a href="#steps" class="nav-cta btnish">はじめる</a>
+  </div>
+</header>
+
+<main>
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div class="hero-copy">
+        <h1 class="hero-vertical">新しい家に、<br><span class="accent">良い運</span>を招く。</h1>
+        <div class="hero-side">
+          <span class="eyebrow">For your new home</span>
+          <p class="hero-lede">引っ越しは、住まいの「気」がまっさらに整う一度きりの機会。むずかしく考えず、最初の一歩からやさしくご案内します。</p>
+          <div class="hero-cta">
+            <a href="#steps" class="btn btn-primary">まず、この順で →</a>
+            <a href="#dirs" class="btn btn-ghost">八方位を見る</a>
+          </div>
+        </div>
+      </div>
+      <div class="compass-holder">
+        <canvas id="compass" width="840" height="840" role="img" aria-label="八方位と各方角のラッキーカラーを示した方位盤"></canvas>
+      </div>
+    </div>
+  </section>
+
+  <section id="steps" class="alt">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="eyebrow">Three steps</span>
+        <h2>新居に移ったら、まずこの順で。</h2>
+        <p>風水は完璧を目指すものではありません。順番に沿って、できることから。三つの段階に分けて考えると迷いません。</p>
+      </div>
+      <div class="steps">
+        <article class="step reveal"><span class="num">其の一</span><h3>方位を知る</h3><p>生年月日から導く吉方位、そして鬼門（北東）・裏鬼門（南西）の考え方。まずは家の向きと気の通り道を把握します。</p></article>
+        <article class="step reveal"><span class="num">其の二</span><h3>部屋を整える</h3><p>玄関・寝室・水回りを、色とものの配置でととのえる。清潔・換気・整理整頓という基本が、何よりの開運です。</p></article>
+        <article class="step reveal"><span class="num">其の三</span><h3>運気を育てる</h3><p>金運・恋愛運・健康運。高めたい運気に合わせて、方位とラッキーカラーを少しずつ暮らしに取り入れていきます。</p></article>
+      </div>
+    </div>
+  </section>
+
+  <section id="rooms">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="eyebrow">Room by room</span>
+        <h2>部屋別ガイド</h2>
+        <p>それぞれの部屋には役割があります。基調となる色と、今日からできる一つの工夫を部屋ごとにまとめました。</p>
+      </div>
+      <div class="rooms" id="roomGrid"></div>
+    </div>
+  </section>
+
+  <section id="dirs" class="alt">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="eyebrow">Eight directions</span>
+        <h2>方位 × 色 × 運気</h2>
+        <p>八つの方位には、それぞれ司る運気とラッキーカラーがあります。高めたい運気の方位から、色を一点添えてみてください。</p>
+      </div>
+      <div class="dirs" id="dirGrid"></div>
+    </div>
+  </section>
+
+  <section id="goals">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="eyebrow">By purpose</span>
+        <h2>目的別で選ぶ</h2>
+        <p>いま、どの運気を育てたいですか。目的から逆引きで、方位・色・部屋の工夫にたどり着けます。</p>
+      </div>
+      <div class="goals reveal">
+        <a class="goal" href="direction.html?slug=west"><span class="g-dot"></span>金運</a>
+        <a class="goal" href="direction.html?slug=north"><span class="g-dot"></span>恋愛運</a>
+        <a class="goal" href="direction.html?slug=east"><span class="g-dot"></span>仕事運</a>
+        <a class="goal" href="direction.html?slug=southwest"><span class="g-dot"></span>健康運</a>
+        <a class="goal" href="direction.html?slug=southwest"><span class="g-dot"></span>家庭運</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="alt">
+    <div class="wrap closing reveal">
+      <div class="seal" aria-hidden="true">開運</div>
+      <blockquote>一番大切なのは、あなたがその家を「好き」だと感じること。</blockquote>
+      <cite>方位のいえ</cite>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="wrap foot-grid">
+    <div>
+      <a href="index.html" class="brand"><span class="mark" aria-hidden="true"></span>方位のいえ</a>
+      <p class="disclaimer" style="margin-top:1rem;">新居に移った方へ、風水を「暮らしを整える知恵」としてお届けする情報メディアです。</p>
+    </div>
+    <nav>
+      <div>
+        <h4>Guide</h4>
+        <ul>
+          <li><a href="#steps">はじめての風水</a></li>
+          <li><a href="#rooms">部屋別ガイド</a></li>
+          <li><a href="#dirs">八方位</a></li>
+          <li><a href="#goals">運気別</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>About</h4>
+        <ul>
+          <li><a href="#">監修・出典</a></li>
+          <li><a href="#">免責事項</a></li>
+          <li><a href="#">お問い合わせ</a></li>
+        </ul>
+      </div>
+    </nav>
+  </div>
+  <div class="wrap">
+    <p class="disclaimer">※ 本サイトの内容は風水・家相の一般的な考え方に基づく情報であり、効果を保証するものではありません。取り入れる範囲はご自身の心地よさを第一にお選びください。</p>
+  </div>
+</footer>
+
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
